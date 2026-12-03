@@ -16,3 +16,4 @@ pgdump,sha256,native_read,6,0,0.03125,0.46875
 pgdump,sha256_gpg,restore_compare,0,0,1.0,1.0
 pgdump,native_read,restore_compare,0,12,0.00048828125,0.00830078125
 pgdump,restore_basic,restore_compare,0,12,0.00048828125,0.00830078125
+pooled,sha256,sha256_gpg,0,18,7.62939453125e-06,7.62939453125e-06

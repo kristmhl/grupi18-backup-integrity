@@ -1,0 +1,11 @@
+# Analysis (make all): reproduces tables and figures from the committed result CSVs
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+
+# Full experiment (make experiment): drives Docker and MinIO from the host
+psutil>=5.9
+boto3>=1.34
+psycopg[binary]>=3.1
+pymysql>=1.1
