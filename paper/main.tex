@@ -1,0 +1,148 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx,booktabs,url,hyperref,amsmath}
+\begin{document}
+\title{Trust but Verify: Automated Integrity Verification and Restore Testing for Database Backups}
+\author{\IEEEauthorblockN{Krist Mihali, Asir S\"unter}
+\IEEEauthorblockA{MSc Cybersecurity, Software and Database Security, Group 18\\
+Code and data: \url{https://github.com/kristmhl/grupi18-backup-integrity}}}
+\maketitle
+
+\begin{abstract}
+A database backup that finishes without an error is not necessarily a backup that can be restored, or one that nobody has changed. We compare five verification approaches (SHA-256, GPG-signed SHA-256, native tool checks, basic restore, restore with data comparison) on 288 backups from \texttt{pg\_dump}, pgBackRest and mariadb-backup, 78 of which we altered in five ways. Signed checksums and restore-with-comparison detected all 78 alterations; a plain SHA-256 detected 60 of 78 and missed all 18 alterations where the attacker also rewrote the checksum. A restore that only has to succeed detected 18 of 30 altered \texttt{pg\_dump} backups. Verification costs range from 0.09 s to 29 s per backup. We also test whether MinIO object lock stops the backup account from changing or deleting backups: compliance mode did, governance mode did not against a two-step attack. All code and results are public.
+\end{abstract}
+
+\begin{IEEEkeywords}
+database backup, integrity verification, restore testing, immutable storage, object lock, ransomware
+\end{IEEEkeywords}
+
+
+\section{Introduction}
+Backups are the last defence against ransomware, operator error and silent storage faults, and attackers know it: a 2024 Sophos survey reports that backups were targeted in 94\% of ransomware incidents \cite{sophos}. Yet a backup job that exits with success says little about the stored artefact. We ask three research questions.
+\begin{itemize}
+\item \textbf{RQ1} How reliably do different integrity mechanisms detect corrupted or altered backups?
+\item \textbf{RQ2} What is the time to detect and the cost of each mechanism?
+\item \textbf{RQ3} Does immutable storage (MinIO object lock) prevent modification or deletion by the backup account?
+\end{itemize}
+
+\section{Background and Related Work}
+Amvrosiadis and Bhadkamkar studied 775 million backup jobs and how they fail \cite{amvr}, but their unit is the failing job; ours is a job that reported success. Storage-fault studies show databases such as PostgreSQL can lose data when fsync fails \cite{fsync} and fault injection finds further data-loss bugs \cite{lazyfs}, which is why an exit code is weak evidence. Ransomware surveys \cite{oz,mcintosh} cover endpoint defence; Remembrall protects system backups against deletion of shadow copies \cite{hou}. Ledger and verifiable databases \cite{ledgerdb,veribench} make tampering evident by design but protect live data; we evaluate controls an operator can add to ordinary backups. Standards ask for exactly these controls: NIST SP 800-53 CP-9(1) and CP-9(2) require testing of backup integrity and sampled restoration, and CIS Control 11.5 asks for recovery tests at least quarterly. A mapping is in the repository (\texttt{paper/standards\_mapping.md}). We found no prior study that compares these approaches on one corpus with known alterations, but our search was limited.
+
+\section{Method}
+\textbf{Systems.} PostgreSQL with \texttt{pg\_dump -Fc}, PostgreSQL with pgBackRest, and MariaDB with mariadb-backup, in Docker Desktop on WSL2. Backups were stored in MinIO (RELEASE.2025-10-15T17-29-55Z).
+
+\textbf{Corpus.} 288 backups: 100 \texttt{pg\_dump}, 94 pgBackRest, 94 mariadb-backup; 210 clean and 78 altered. Alterations: truncate, bit flip, delete segment, modified rows (\texttt{pg\_dump} only), and \emph{tampered consistent}, where the attacker changes the backup and recomputes the stored SHA-256.
+
+\textbf{Approaches.} (1) \texttt{sha256}: recompute and compare a stored hash. (2) \texttt{sha256\_gpg}: the hash file carries a detached GPG signature. (3) \texttt{native}: \texttt{pg\_restore --list} (TOC) and a full read for \texttt{pg\_dump}, pgBackRest verify, mariadb-backup prepare. (4) \texttt{restore\_basic}: restore into a scratch instance and require success. (5) \texttt{restore\_compare}: restore and compare content with the source.
+
+\textbf{Protocol and statistics.} Five repetitions. Detection rates have Wilson 95\% intervals; approaches are compared with exact McNemar tests, Holm-corrected within a family. Times are means over repetitions with $t$-intervals; paired Wilcoxon tests on the 70 clean backups per tool, Holm-corrected, with rank-biserial effect size.
+
+\section{Results}
+\subsection{RQ1: Detection}
+Table~\ref{tab:det} gives detection of the 78 altered backups in repetition 1, which is deterministic. No approach flagged a clean backup in repetition 1 (0/70 clean per tool).
+
+\begin{table}[t]\centering\caption{Altered backups detected (repetition 1).}\label{tab:det}
+\begin{tabular}{lr}\toprule
+Approach & Detected\\\midrule
+\texttt{sha256} & 60/78\\
+\texttt{sha256\_gpg} & 78/78\\
+\texttt{restore\_compare} & 78/78\\
+\texttt{pg\_dump} native TOC & 0/30\\
+\texttt{pg\_dump} native full read & 18/30\\
+\texttt{pg\_dump} \texttt{restore\_basic} & 18/30\\
+pgBackRest native / restore & 24/24\\
+mariadb-backup native / restore & 24/24\\\bottomrule\end{tabular}\end{table}
+
+The plain hash missed every tampered-consistent backup (0/18): an attacker who can rewrite the backup can rewrite the hash. Signing closes this gap under the assumption that the signing key is not on the backup host. Per tool, \texttt{sha256} vs.\ \texttt{sha256\_gpg} has 0 vs.\ 6 discordant pairs (exact McNemar $p=0.031$, Holm $p=0.47$), so the per-tool difference is not significant after correction; pooled it is 0 vs.\ 18 ($p=7.6\times10^{-6}$). For \texttt{pg\_dump}, the full read vs.\ \texttt{restore\_compare} difference is 0 vs.\ 12 (Holm $p=0.008$). Reading only the table of contents detected nothing, and a restore that merely has to succeed missed modified rows.
+
+
+\begin{table}[t]\centering\caption{Detection per tool, repetition 1 (altered backups; Wilson 95\% interval for the rate).}\label{tab:tool}
+\begin{tabular}{llrr}\toprule
+Tool & Approach & Detected & 95\% CI\\\midrule
+\texttt{pg\_dump} & \texttt{sha256} & 24/30 & 0.63--0.90\\
+\texttt{pg\_dump} & \texttt{sha256\_gpg} & 30/30 & 0.89--1.00\\
+\texttt{pg\_dump} & \texttt{restore\_basic} & 18/30 & 0.42--0.75\\
+\texttt{pg\_dump} & \texttt{restore\_compare} & 30/30 & 0.89--1.00\\
+pgBackRest & \texttt{sha256} & 18/24 & 0.55--0.88\\
+pgBackRest & \texttt{sha256\_gpg} & 24/24 & 0.86--1.00\\
+mariadb-backup & \texttt{sha256} & 18/24 & 0.55--0.88\\
+mariadb-backup & \texttt{sha256\_gpg} & 24/24 & 0.86--1.00\\\bottomrule\end{tabular}\end{table}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figs/fig_detection.png}\caption{Detection by approach and tool.}\end{figure}
+
+\textbf{Anomalies.} In repetition 4, 8 of 7{,}700 rows were affected by Go-runtime crashes in the Docker CLI: 6 spurious \texttt{pg\_dump} TOC detections and 2 false positives for mariadb-backup native checks. Raw and adjusted numbers are published; timings exclude the two false positives.
+
+\subsection{RQ2: Time and cost}
+Table~\ref{tab:cost} gives mean seconds per backup. Signing adds about 0.1 s. Restores cost one to two orders of magnitude more than hashes but are the only approach that also shows the backup is usable. Storage overhead is small (pgBackRest 0.21\%); CPU figures were noisy because the machine was shared.
+
+
+\begin{table}[t]\centering\caption{Mean time per backup in seconds (5 repetitions; 95\% $t$-interval in the repository).}\label{tab:cost}
+\begin{tabular}{lrrr}\toprule
+Approach & \texttt{pg\_dump} & pgBackRest & mariadb-backup\\\midrule
+\texttt{sha256} & 0.09 & 6.66 & 0.41\\
+\texttt{sha256\_gpg} & 0.19 & 6.77 & 0.52\\
+native (TOC) / native & 0.17 & 27.5 & 11.5\\
+\texttt{pg\_dump} native read & 2.1 & -- & --\\
+\texttt{restore\_basic} & 3.65 & 28.6 & 12.3\\
+\texttt{restore\_compare} & 4.16 & 29.0 & 14.2\\\bottomrule\end{tabular}\end{table}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figs/fig_cost_detection.png}\caption{Cost against detection.}\end{figure}
+
+\subsection{RQ3: Immutable storage}
+Without versioning or lock, all deletions and overwrites succeeded. With versioning only, deleting a version destroyed the backup. In governance mode the backup account without the bypass permission was denied a direct version delete, but a two-step attack (shorten the retention with the bypass header, then delete) succeeded in 4 of 4 trials, because this MinIO version did not check the bypass permission when retention was changed. Compliance mode preserved the backup in every case, including for the root account. A corrupted backup written into a locked bucket is preserved as corrupted, so immutability protects against change after the fact, not against bad data.
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figs/fig_objectlock.png}\caption{Object-lock outcomes by mode and attack.}\end{figure}
+
+\section{Discussion}
+\subsection{What each approach is good for}
+\textbf{Plain hash.} Cheap and catches accidental damage and naive tampering, but it proves only that the backup matches \emph{a} stored value. In our corpus it missed every case where the attacker also rewrote the value (0/18), so it gives integrity against faults, not authenticity against an attacker.
+
+\textbf{Signed hash.} Adds roughly 0.1 s per backup and detected all 78 alterations. Its security rests entirely on the key: if the private key is reachable from the backup host, the attacker can sign too. The key must be held elsewhere.
+
+\textbf{Native checks.} Results depend on the tool. For pgBackRest and mariadb-backup they detected every alteration; for \texttt{pg\_dump} a TOC check found nothing, because truncation and corruption inside table data do not touch the table of contents. A full read found 18/30.
+
+\textbf{Restore.} A restore that only has to succeed missed 12 of 30 altered \texttt{pg\_dump} backups, namely those whose content was changed but remained loadable. Only restore with comparison against the source caught them. It is also the only approach that shows the backup is usable, but it costs seconds to tens of seconds per backup and needs a scratch instance and a reference.
+
+\subsection{Recommended layering}
+(i) A signed hash on every backup as the frequent, cheap gate. (ii) A sampled restore with comparison as the periodic test. (iii) Compliance-mode object lock so that the backup account cannot remove or shorten what it has written. Governance mode alone is not enough against a holder of the bypass header, in the version we tested. None of these protects against bad data written in the first place, which is why verification must run on the backup before it is locked.
+
+\subsection{Relation to standards}
+Table~\ref{tab:std} maps the experiment to controls. The approaches line up with NIST SP 800-53 CP-9(1) (testing for reliability and integrity), CP-9(2) (restoration from a sample) and CP-9(8) (cryptographic protection against modification), CIS Control 11.5 (test recovery at least quarterly on a sample), and NIST CSF 2.0 RC.RP-03 (verify backup integrity before restoration). Our reading of CWE-345 is that a bare checksum shows integrity but not authenticity; this is our interpretation, not a statement of the standard. The SSDF practice PS.2 (verifying software release integrity) uses the same technique on a different asset, so we treat it as an analogy.
+
+\begin{table}[t]\centering\caption{Standards and the approach that addresses them.}\label{tab:std}
+\begin{tabular}{p{2.6cm}p{5.2cm}}\toprule
+Control & Addressed by\\\midrule
+NIST CP-9(1) & native checks, restore tests\\
+NIST CP-9(2) & \texttt{restore\_basic}, \texttt{restore\_compare}\\
+NIST CP-9(8) & \texttt{sha256\_gpg}\\
+CIS 11.5 & restore tests and their measured cost\\
+CIS 11.3, 11.4 & signed hashes, object lock (partial)\\
+OWASP A08, CWE-345 & signed hash vs.\ bare hash\\\bottomrule\end{tabular}\end{table}
+
+\section{Replication Package}
+The repository contains the lab (Docker Compose, MinIO and PostgreSQL images), the data loader, the corruption harness, the verification pipeline, the object-lock tests, the analysis scripts and all result files. \texttt{make all} reruns the analysis from the stored result files (cost and statistics, with a self-check); \texttt{make experiment} lists the stages that regenerate the data. The experiment chain was run stage by stage, not as one invocation. Keys, credentials and \texttt{.env} files are not in the repository; the signer's public key is.
+
+\section{Threats to Validity}
+\textbf{Internal.} In repetition 4, 8 of 7{,}700 rows were affected by Go-runtime crashes in the Docker CLI (6 spurious \texttt{pg\_dump} TOC detections, 2 mariadb-backup false positives); four more \texttt{pg\_dump} native-read truncate rows have traces but are correct detections. We publish raw and adjusted numbers, and timing excludes the two false positives. Detection was deterministic in repetition 1, so repetitions mainly measure timing and crash noise; tests use backups as the unit. CPU figures are noisy because the machine was shared, and no cold-cache runs were made.
+
+\textbf{Construct.} Alterations are synthetic, and \emph{tampered consistent} assumes an attacker who can rewrite the backup and its stored hash but has no signing key; an attacker with the key defeats the signature. A crash counts as a flag. The object-lock results describe one MinIO version and four trials of the shorten-then-delete attack.
+
+\textbf{External.} One dataset, one machine under Docker Desktop on WSL2, three tools, small backups. Times will grow with size and rankings may change at scale. The corpus meets our 200+ backups and 50+ altered targets but yields wide intervals for small cells: per tool, \texttt{sha256} vs.\ \texttt{sha256\_gpg} is 0 vs.\ 6 discordant pairs and not significant after correction.
+
+\textbf{Conclusion.} Many comparisons are made, so we report raw and Holm-corrected $p$ values. Literature search was limited to Crossref and web search, and we read most cited works only as abstracts or summaries.
+
+\section{Ethics}
+All data are synthetic and contain no personal information. Attacks ran only against our own local lab, and the corruption harness contains no evasion, persistence or network code. The governance-mode finding concerns a documented feature of an open-source product; if it is judged a defect it should be reported to the maintainers before wider publication. Anomalies and non-significant results are reported rather than removed. Scripts and analysis drafts were produced with an AI assistant and reviewed and run by the authors.
+
+\section{Conclusion}
+Do not trust a backup because the job succeeded. Sign checksums, test restores on a sample, and use compliance-mode immutability; governance mode alone did not resist the backup account in our tests. Future work includes larger backups, an attacker who rewrites pgBackRest manifests, cold-cache and idle-machine measurements, and testing other object stores.
+
+\begin{thebibliography}{9}
+\bibitem{sophos} Sophos, ``The impact of compromised backups on ransomware outcomes,'' 2024. \url{https://www.sophos.com/en-us/blog/the-impact-of-compromised-backups-on-ransomware-outcomes}
+\bibitem{amvr} G. Amvrosiadis and M. Bhadkamkar, ``Getting back up: Understanding how enterprise data backups fail,'' in \emph{USENIX ATC}, 2016.
+\bibitem{fsync} A. Rebello \emph{et al.}, ``Can applications recover from fsync failures?'' \emph{ACM Trans.\ Storage}, vol.~17, no.~2, 2021. doi:10.1145/3450338
+\bibitem{lazyfs} M. Ramos \emph{et al.}, ``When amnesia strikes: Understanding and reproducing data loss bugs with fault injection,'' \emph{PVLDB}, vol.~17, no.~11, pp.~3017--3030, 2024. doi:10.14778/3681954.3681980
+\bibitem{oz} H. Oz \emph{et al.}, ``A survey on ransomware: Evolution, taxonomy, and defense solutions,'' \emph{ACM Comput.\ Surv.}, 2022. doi:10.1145/3514229
+\bibitem{mcintosh} T. McIntosh \emph{et al.}, ``Ransomware reloaded,'' \emph{ACM Comput.\ Surv.}, 2024. doi:10.1145/3691340
+\bibitem{hou} Y. Hou \emph{et al.}, ``Preventing disruption of system backup against ransomware attacks,'' \emph{Proc.\ ACM Softw.\ Eng.}, 2025. doi:10.1145/3728880
+\bibitem{ledgerdb} X. Yang \emph{et al.}, ``LedgerDB: A centralized ledger database for universal audit and verification,'' \emph{PVLDB}, vol.~13, no.~12, pp.~3138--3151, 2020. doi:10.14778/3415478.3415540
+\bibitem{veribench} C. Yue \emph{et al.}, ``VeriBench: Analyzing the performance of database systems with verifiability,'' \emph{PVLDB}, vol.~16, no.~9, pp.~2145--2157, 2023. doi:10.14778/3598581.3598588
+\end{thebibliography}
+\end{document}
