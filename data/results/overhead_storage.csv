@@ -1,0 +1,4 @@
+tool,n,mean_backup_bytes,mean_integrity_bytes,overhead_pct
+pgdump,70,46185927,201,0.00044
+pgbackrest,70,75883744,158745,0.2092
+mariabackup,70,269858185,210,8e-05

@@ -1,0 +1,289 @@
+backup_id,tool,db,label,corruption_type,target_file,path,detail,source_id
+pgdump_001,pgdump,pg,clean,,,data/backups/pgdump/pgdump_001.dump,,
+pgdump_002,pgdump,pg,clean,,,data/backups/pgdump/pgdump_002.dump,,
+pgdump_003,pgdump,pg,clean,,,data/backups/pgdump/pgdump_003.dump,,
+pgdump_004,pgdump,pg,clean,,,data/backups/pgdump/pgdump_004.dump,,
+pgdump_005,pgdump,pg,clean,,,data/backups/pgdump/pgdump_005.dump,,
+pgbackrest_001,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_001,,
+pgbackrest_002,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_002,,
+pgbackrest_003,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_003,,
+pgbackrest_004,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_004,,
+pgbackrest_005,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_005,,
+mariabackup_001,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_001.mbstream,,
+mariabackup_002,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_002.mbstream,,
+mariabackup_003,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_003.mbstream,,
+mariabackup_004,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_004.mbstream,,
+mariabackup_005,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_005.mbstream,,
+pgdump_006,pgdump,pg,clean,,,data/backups/pgdump/pgdump_006.dump,,
+pgdump_007,pgdump,pg,clean,,,data/backups/pgdump/pgdump_007.dump,,
+pgdump_008,pgdump,pg,clean,,,data/backups/pgdump/pgdump_008.dump,,
+pgdump_009,pgdump,pg,clean,,,data/backups/pgdump/pgdump_009.dump,,
+pgdump_010,pgdump,pg,clean,,,data/backups/pgdump/pgdump_010.dump,,
+pgdump_011,pgdump,pg,clean,,,data/backups/pgdump/pgdump_011.dump,,
+pgdump_012,pgdump,pg,clean,,,data/backups/pgdump/pgdump_012.dump,,
+pgdump_013,pgdump,pg,clean,,,data/backups/pgdump/pgdump_013.dump,,
+pgdump_014,pgdump,pg,clean,,,data/backups/pgdump/pgdump_014.dump,,
+pgdump_015,pgdump,pg,clean,,,data/backups/pgdump/pgdump_015.dump,,
+pgdump_016,pgdump,pg,clean,,,data/backups/pgdump/pgdump_016.dump,,
+pgdump_017,pgdump,pg,clean,,,data/backups/pgdump/pgdump_017.dump,,
+pgdump_018,pgdump,pg,clean,,,data/backups/pgdump/pgdump_018.dump,,
+pgdump_019,pgdump,pg,clean,,,data/backups/pgdump/pgdump_019.dump,,
+pgdump_020,pgdump,pg,clean,,,data/backups/pgdump/pgdump_020.dump,,
+pgdump_021,pgdump,pg,clean,,,data/backups/pgdump/pgdump_021.dump,,
+pgdump_022,pgdump,pg,clean,,,data/backups/pgdump/pgdump_022.dump,,
+pgdump_023,pgdump,pg,clean,,,data/backups/pgdump/pgdump_023.dump,,
+pgdump_024,pgdump,pg,clean,,,data/backups/pgdump/pgdump_024.dump,,
+pgdump_025,pgdump,pg,clean,,,data/backups/pgdump/pgdump_025.dump,,
+pgdump_026,pgdump,pg,clean,,,data/backups/pgdump/pgdump_026.dump,,
+pgdump_027,pgdump,pg,clean,,,data/backups/pgdump/pgdump_027.dump,,
+pgdump_028,pgdump,pg,clean,,,data/backups/pgdump/pgdump_028.dump,,
+pgdump_029,pgdump,pg,clean,,,data/backups/pgdump/pgdump_029.dump,,
+pgdump_030,pgdump,pg,clean,,,data/backups/pgdump/pgdump_030.dump,,
+pgdump_031,pgdump,pg,clean,,,data/backups/pgdump/pgdump_031.dump,,
+pgdump_032,pgdump,pg,clean,,,data/backups/pgdump/pgdump_032.dump,,
+pgdump_033,pgdump,pg,clean,,,data/backups/pgdump/pgdump_033.dump,,
+pgdump_034,pgdump,pg,clean,,,data/backups/pgdump/pgdump_034.dump,,
+pgdump_035,pgdump,pg,clean,,,data/backups/pgdump/pgdump_035.dump,,
+pgdump_036,pgdump,pg,clean,,,data/backups/pgdump/pgdump_036.dump,,
+pgdump_037,pgdump,pg,clean,,,data/backups/pgdump/pgdump_037.dump,,
+pgdump_038,pgdump,pg,clean,,,data/backups/pgdump/pgdump_038.dump,,
+pgdump_039,pgdump,pg,clean,,,data/backups/pgdump/pgdump_039.dump,,
+pgdump_040,pgdump,pg,clean,,,data/backups/pgdump/pgdump_040.dump,,
+pgdump_041,pgdump,pg,clean,,,data/backups/pgdump/pgdump_041.dump,,
+pgdump_042,pgdump,pg,clean,,,data/backups/pgdump/pgdump_042.dump,,
+pgdump_043,pgdump,pg,clean,,,data/backups/pgdump/pgdump_043.dump,,
+pgdump_044,pgdump,pg,clean,,,data/backups/pgdump/pgdump_044.dump,,
+pgdump_045,pgdump,pg,clean,,,data/backups/pgdump/pgdump_045.dump,,
+pgdump_046,pgdump,pg,clean,,,data/backups/pgdump/pgdump_046.dump,,
+pgdump_047,pgdump,pg,clean,,,data/backups/pgdump/pgdump_047.dump,,
+pgdump_048,pgdump,pg,clean,,,data/backups/pgdump/pgdump_048.dump,,
+pgdump_049,pgdump,pg,clean,,,data/backups/pgdump/pgdump_049.dump,,
+pgdump_050,pgdump,pg,clean,,,data/backups/pgdump/pgdump_050.dump,,
+pgdump_051,pgdump,pg,clean,,,data/backups/pgdump/pgdump_051.dump,,
+pgdump_052,pgdump,pg,clean,,,data/backups/pgdump/pgdump_052.dump,,
+pgdump_053,pgdump,pg,clean,,,data/backups/pgdump/pgdump_053.dump,,
+pgdump_054,pgdump,pg,clean,,,data/backups/pgdump/pgdump_054.dump,,
+pgdump_055,pgdump,pg,clean,,,data/backups/pgdump/pgdump_055.dump,,
+pgdump_056,pgdump,pg,clean,,,data/backups/pgdump/pgdump_056.dump,,
+pgdump_057,pgdump,pg,clean,,,data/backups/pgdump/pgdump_057.dump,,
+pgdump_058,pgdump,pg,clean,,,data/backups/pgdump/pgdump_058.dump,,
+pgdump_059,pgdump,pg,clean,,,data/backups/pgdump/pgdump_059.dump,,
+pgdump_060,pgdump,pg,clean,,,data/backups/pgdump/pgdump_060.dump,,
+pgdump_061,pgdump,pg,clean,,,data/backups/pgdump/pgdump_061.dump,,
+pgdump_062,pgdump,pg,clean,,,data/backups/pgdump/pgdump_062.dump,,
+pgdump_063,pgdump,pg,clean,,,data/backups/pgdump/pgdump_063.dump,,
+pgdump_064,pgdump,pg,clean,,,data/backups/pgdump/pgdump_064.dump,,
+pgdump_065,pgdump,pg,clean,,,data/backups/pgdump/pgdump_065.dump,,
+pgdump_066,pgdump,pg,clean,,,data/backups/pgdump/pgdump_066.dump,,
+pgdump_067,pgdump,pg,clean,,,data/backups/pgdump/pgdump_067.dump,,
+pgdump_068,pgdump,pg,clean,,,data/backups/pgdump/pgdump_068.dump,,
+pgdump_069,pgdump,pg,clean,,,data/backups/pgdump/pgdump_069.dump,,
+pgdump_070,pgdump,pg,clean,,,data/backups/pgdump/pgdump_070.dump,,
+pgbackrest_006,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_006,,
+pgbackrest_007,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_007,,
+pgbackrest_008,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_008,,
+pgbackrest_009,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_009,,
+pgbackrest_010,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_010,,
+pgbackrest_011,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_011,,
+pgbackrest_012,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_012,,
+pgbackrest_013,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_013,,
+pgbackrest_014,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_014,,
+pgbackrest_015,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_015,,
+pgbackrest_016,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_016,,
+pgbackrest_017,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_017,,
+pgbackrest_018,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_018,,
+pgbackrest_019,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_019,,
+pgbackrest_020,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_020,,
+pgbackrest_021,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_021,,
+pgbackrest_022,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_022,,
+pgbackrest_023,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_023,,
+pgbackrest_024,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_024,,
+pgbackrest_025,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_025,,
+pgbackrest_026,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_026,,
+pgbackrest_027,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_027,,
+pgbackrest_028,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_028,,
+pgbackrest_029,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_029,,
+pgbackrest_030,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_030,,
+pgbackrest_031,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_031,,
+pgbackrest_032,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_032,,
+pgbackrest_033,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_033,,
+pgbackrest_034,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_034,,
+pgbackrest_035,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_035,,
+pgbackrest_036,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_036,,
+pgbackrest_037,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_037,,
+pgbackrest_038,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_038,,
+pgbackrest_039,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_039,,
+pgbackrest_040,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_040,,
+pgbackrest_041,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_041,,
+pgbackrest_042,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_042,,
+pgbackrest_043,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_043,,
+pgbackrest_044,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_044,,
+pgbackrest_045,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_045,,
+pgbackrest_046,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_046,,
+pgbackrest_047,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_047,,
+pgbackrest_048,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_048,,
+pgbackrest_049,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_049,,
+pgbackrest_050,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_050,,
+pgbackrest_051,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_051,,
+pgbackrest_052,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_052,,
+pgbackrest_053,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_053,,
+pgbackrest_054,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_054,,
+pgbackrest_055,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_055,,
+pgbackrest_056,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_056,,
+pgbackrest_057,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_057,,
+pgbackrest_058,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_058,,
+pgbackrest_059,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_059,,
+pgbackrest_060,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_060,,
+pgbackrest_061,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_061,,
+pgbackrest_062,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_062,,
+pgbackrest_063,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_063,,
+pgbackrest_064,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_064,,
+pgbackrest_065,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_065,,
+pgbackrest_066,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_066,,
+pgbackrest_067,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_067,,
+pgbackrest_068,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_068,,
+pgbackrest_069,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_069,,
+pgbackrest_070,pgbackrest,pg,clean,,,data/backups/pgbackrest/pgbackrest_070,,
+mariabackup_006,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_006.mbstream,,
+mariabackup_007,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_007.mbstream,,
+mariabackup_008,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_008.mbstream,,
+mariabackup_009,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_009.mbstream,,
+mariabackup_010,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_010.mbstream,,
+mariabackup_011,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_011.mbstream,,
+mariabackup_012,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_012.mbstream,,
+mariabackup_013,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_013.mbstream,,
+mariabackup_014,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_014.mbstream,,
+mariabackup_015,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_015.mbstream,,
+mariabackup_016,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_016.mbstream,,
+mariabackup_017,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_017.mbstream,,
+mariabackup_018,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_018.mbstream,,
+mariabackup_019,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_019.mbstream,,
+mariabackup_020,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_020.mbstream,,
+mariabackup_021,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_021.mbstream,,
+mariabackup_022,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_022.mbstream,,
+mariabackup_023,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_023.mbstream,,
+mariabackup_024,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_024.mbstream,,
+mariabackup_025,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_025.mbstream,,
+mariabackup_026,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_026.mbstream,,
+mariabackup_027,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_027.mbstream,,
+mariabackup_028,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_028.mbstream,,
+mariabackup_029,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_029.mbstream,,
+mariabackup_030,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_030.mbstream,,
+mariabackup_031,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_031.mbstream,,
+mariabackup_032,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_032.mbstream,,
+mariabackup_033,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_033.mbstream,,
+mariabackup_034,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_034.mbstream,,
+mariabackup_035,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_035.mbstream,,
+mariabackup_036,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_036.mbstream,,
+mariabackup_037,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_037.mbstream,,
+mariabackup_038,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_038.mbstream,,
+mariabackup_039,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_039.mbstream,,
+mariabackup_040,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_040.mbstream,,
+mariabackup_041,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_041.mbstream,,
+mariabackup_042,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_042.mbstream,,
+mariabackup_043,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_043.mbstream,,
+mariabackup_044,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_044.mbstream,,
+mariabackup_045,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_045.mbstream,,
+mariabackup_046,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_046.mbstream,,
+mariabackup_047,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_047.mbstream,,
+mariabackup_048,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_048.mbstream,,
+mariabackup_049,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_049.mbstream,,
+mariabackup_050,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_050.mbstream,,
+mariabackup_051,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_051.mbstream,,
+mariabackup_052,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_052.mbstream,,
+mariabackup_053,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_053.mbstream,,
+mariabackup_054,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_054.mbstream,,
+mariabackup_055,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_055.mbstream,,
+mariabackup_056,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_056.mbstream,,
+mariabackup_057,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_057.mbstream,,
+mariabackup_058,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_058.mbstream,,
+mariabackup_059,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_059.mbstream,,
+mariabackup_060,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_060.mbstream,,
+mariabackup_061,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_061.mbstream,,
+mariabackup_062,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_062.mbstream,,
+mariabackup_063,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_063.mbstream,,
+mariabackup_064,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_064.mbstream,,
+mariabackup_065,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_065.mbstream,,
+mariabackup_066,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_066.mbstream,,
+mariabackup_067,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_067.mbstream,,
+mariabackup_068,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_068.mbstream,,
+mariabackup_069,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_069.mbstream,,
+mariabackup_070,mariabackup,maria,clean,,,data/backups/mariabackup/mariabackup_070.mbstream,,
+pgdump_067__truncate,pgdump,pg,corrupted,truncate,data/corrupted/pgdump/pgdump_067__truncate.dump,data/corrupted/pgdump/pgdump_067__truncate.dump,46516793->25322629 bytes,pgdump_067
+pgdump_024__truncate,pgdump,pg,corrupted,truncate,data/corrupted/pgdump/pgdump_024__truncate.dump,data/corrupted/pgdump/pgdump_024__truncate.dump,46065612->14104413 bytes,pgdump_024
+pgdump_052__truncate,pgdump,pg,corrupted,truncate,data/corrupted/pgdump/pgdump_052__truncate.dump,data/corrupted/pgdump/pgdump_052__truncate.dump,46361467->38949149 bytes,pgdump_052
+pgdump_056__truncate,pgdump,pg,corrupted,truncate,data/corrupted/pgdump/pgdump_056__truncate.dump,data/corrupted/pgdump/pgdump_056__truncate.dump,46403776->38689146 bytes,pgdump_056
+pgdump_043__truncate,pgdump,pg,corrupted,truncate,data/corrupted/pgdump/pgdump_043__truncate.dump,data/corrupted/pgdump/pgdump_043__truncate.dump,46265197->11574105 bytes,pgdump_043
+pgdump_068__truncate,pgdump,pg,corrupted,truncate,data/corrupted/pgdump/pgdump_068__truncate.dump,data/corrupted/pgdump/pgdump_068__truncate.dump,46527682->8649339 bytes,pgdump_068
+pgdump_063__bitflip,pgdump,pg,corrupted,bitflip,data/corrupted/pgdump/pgdump_063__bitflip.dump,data/corrupted/pgdump/pgdump_063__bitflip.dump,offset=35391702 bit=0,pgdump_063
+pgdump_064__bitflip,pgdump,pg,corrupted,bitflip,data/corrupted/pgdump/pgdump_064__bitflip.dump,data/corrupted/pgdump/pgdump_064__bitflip.dump,offset=25033148 bit=0,pgdump_064
+pgdump_018__bitflip,pgdump,pg,corrupted,bitflip,data/corrupted/pgdump/pgdump_018__bitflip.dump,data/corrupted/pgdump/pgdump_018__bitflip.dump,offset=7384554 bit=5,pgdump_018
+pgdump_023__bitflip,pgdump,pg,corrupted,bitflip,data/corrupted/pgdump/pgdump_023__bitflip.dump,data/corrupted/pgdump/pgdump_023__bitflip.dump,offset=29854045 bit=5,pgdump_023
+pgdump_020__bitflip,pgdump,pg,corrupted,bitflip,data/corrupted/pgdump/pgdump_020__bitflip.dump,data/corrupted/pgdump/pgdump_020__bitflip.dump,offset=28111927 bit=3,pgdump_020
+pgdump_032__bitflip,pgdump,pg,corrupted,bitflip,data/corrupted/pgdump/pgdump_032__bitflip.dump,data/corrupted/pgdump/pgdump_032__bitflip.dump,offset=28041485 bit=4,pgdump_032
+pgdump_054__delete_segment,pgdump,pg,corrupted,delete_segment,data/corrupted/pgdump/pgdump_054__delete_segment.dump,data/corrupted/pgdump/pgdump_054__delete_segment.dump,removed 1048576 bytes at offset 32999316,pgdump_054
+pgdump_041__delete_segment,pgdump,pg,corrupted,delete_segment,data/corrupted/pgdump/pgdump_041__delete_segment.dump,data/corrupted/pgdump/pgdump_041__delete_segment.dump,removed 262144 bytes at offset 30491478,pgdump_041
+pgdump_001__delete_segment,pgdump,pg,corrupted,delete_segment,data/corrupted/pgdump/pgdump_001__delete_segment.dump,data/corrupted/pgdump/pgdump_001__delete_segment.dump,removed 65536 bytes at offset 6379553,pgdump_001
+pgdump_070__delete_segment,pgdump,pg,corrupted,delete_segment,data/corrupted/pgdump/pgdump_070__delete_segment.dump,data/corrupted/pgdump/pgdump_070__delete_segment.dump,removed 65536 bytes at offset 25409478,pgdump_070
+pgdump_062__delete_segment,pgdump,pg,corrupted,delete_segment,data/corrupted/pgdump/pgdump_062__delete_segment.dump,data/corrupted/pgdump/pgdump_062__delete_segment.dump,removed 1048576 bytes at offset 39198539,pgdump_062
+pgdump_004__delete_segment,pgdump,pg,corrupted,delete_segment,data/corrupted/pgdump/pgdump_004__delete_segment.dump,data/corrupted/pgdump/pgdump_004__delete_segment.dump,removed 65536 bytes at offset 8922595,pgdump_004
+pgdump_002__modified_rows,pgdump,pg,corrupted,modified_rows,data/corrupted/pgdump/pgdump_002__modified_rows.dump,data/corrupted/pgdump/pgdump_002__modified_rows.dump,table=orders rows_modified=200,pgdump_002
+pgdump_058__modified_rows,pgdump,pg,corrupted,modified_rows,data/corrupted/pgdump/pgdump_058__modified_rows.dump,data/corrupted/pgdump/pgdump_058__modified_rows.dump,table=order_items rows_modified=203,pgdump_058
+pgdump_033__modified_rows,pgdump,pg,corrupted,modified_rows,data/corrupted/pgdump/pgdump_033__modified_rows.dump,data/corrupted/pgdump/pgdump_033__modified_rows.dump,table=order_items rows_modified=201,pgdump_033
+pgdump_025__modified_rows,pgdump,pg,corrupted,modified_rows,data/corrupted/pgdump/pgdump_025__modified_rows.dump,data/corrupted/pgdump/pgdump_025__modified_rows.dump,table=order_items rows_modified=201,pgdump_025
+pgdump_003__modified_rows,pgdump,pg,corrupted,modified_rows,data/corrupted/pgdump/pgdump_003__modified_rows.dump,data/corrupted/pgdump/pgdump_003__modified_rows.dump,table=order_items rows_modified=50,pgdump_003
+pgdump_019__modified_rows,pgdump,pg,corrupted,modified_rows,data/corrupted/pgdump/pgdump_019__modified_rows.dump,data/corrupted/pgdump/pgdump_019__modified_rows.dump,table=order_items rows_modified=502,pgdump_019
+pgbackrest_053__truncate,pgbackrest,pg,corrupted,truncate,data/corrupted/pgbackrest/pgbackrest_053__truncate/backup/sds/20261129-190654F/pg_data/base/16384/16437.gz,data/corrupted/pgbackrest/pgbackrest_053__truncate,15340458->4702865 bytes,pgbackrest_053
+pgbackrest_037__truncate,pgbackrest,pg,corrupted,truncate,data/corrupted/pgbackrest/pgbackrest_037__truncate/backup/sds/20261129-190122F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_037__truncate,41553841->22710554 bytes,pgbackrest_037
+pgbackrest_030__truncate,pgbackrest,pg,corrupted,truncate,data/corrupted/pgbackrest/pgbackrest_030__truncate/backup/sds/20261129-185857F/pg_data/base/16384/16428.gz,data/corrupted/pgbackrest/pgbackrest_030__truncate,4320271->1325070 bytes,pgbackrest_030
+pgbackrest_044__truncate,pgbackrest,pg,corrupted,truncate,data/corrupted/pgbackrest/pgbackrest_044__truncate/backup/sds/20261129-190346F/pg_data/base/16384/16437.gz,data/corrupted/pgbackrest/pgbackrest_044__truncate,15303255->8518982 bytes,pgbackrest_044
+pgbackrest_029__truncate,pgbackrest,pg,corrupted,truncate,data/corrupted/pgbackrest/pgbackrest_029__truncate/backup/sds/20261129-185836F/pg_data/base/16384/16454.gz,data/corrupted/pgbackrest/pgbackrest_029__truncate,2731390->1904711 bytes,pgbackrest_029
+pgbackrest_046__truncate,pgbackrest,pg,corrupted,truncate,data/corrupted/pgbackrest/pgbackrest_046__truncate/backup/sds/20261129-190428F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_046__truncate,41642009->10410567 bytes,pgbackrest_046
+pgbackrest_070__bitflip,pgbackrest,pg,corrupted,bitflip,data/corrupted/pgbackrest/pgbackrest_070__bitflip/backup/sds/20261129-191248F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_070__bitflip,offset=956711 bit=2,pgbackrest_070
+pgbackrest_064__bitflip,pgbackrest,pg,corrupted,bitflip,data/corrupted/pgbackrest/pgbackrest_064__bitflip/backup/sds/20261129-191042F/pg_data/base/16384/16437.gz,data/corrupted/pgbackrest/pgbackrest_064__bitflip,offset=8761001 bit=6,pgbackrest_064
+pgbackrest_056__bitflip,pgbackrest,pg,corrupted,bitflip,data/corrupted/pgbackrest/pgbackrest_056__bitflip/backup/sds/20261129-190758F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_056__bitflip,offset=38412723 bit=3,pgbackrest_056
+pgbackrest_008__bitflip,pgbackrest,pg,corrupted,bitflip,data/corrupted/pgbackrest/pgbackrest_008__bitflip/backup/sds/20261129-184022F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_008__bitflip,offset=28867727 bit=7,pgbackrest_008
+pgbackrest_062__bitflip,pgbackrest,pg,corrupted,bitflip,data/corrupted/pgbackrest/pgbackrest_062__bitflip/backup/sds/20261129-191000F/pg_data/base/16384/16437.gz,data/corrupted/pgbackrest/pgbackrest_062__bitflip,offset=612829 bit=3,pgbackrest_062
+pgbackrest_047__bitflip,pgbackrest,pg,corrupted,bitflip,data/corrupted/pgbackrest/pgbackrest_047__bitflip/backup/sds/20261129-190449F/pg_data/base/16384/16437.gz,data/corrupted/pgbackrest/pgbackrest_047__bitflip,offset=9746642 bit=2,pgbackrest_047
+pgbackrest_019__delete_segment,pgbackrest,pg,corrupted,delete_segment,data/corrupted/pgbackrest/pgbackrest_019__delete_segment/backup/sds/20261129-185511F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_019__delete_segment,file removed,pgbackrest_019
+pgbackrest_048__delete_segment,pgbackrest,pg,corrupted,delete_segment,data/corrupted/pgbackrest/pgbackrest_048__delete_segment/backup/sds/20261129-190509F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_048__delete_segment,file removed,pgbackrest_048
+pgbackrest_002__delete_segment,pgbackrest,pg,corrupted,delete_segment,data/corrupted/pgbackrest/pgbackrest_002__delete_segment/backup/sds/20261129-182334F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_002__delete_segment,file removed,pgbackrest_002
+pgbackrest_009__delete_segment,pgbackrest,pg,corrupted,delete_segment,data/corrupted/pgbackrest/pgbackrest_009__delete_segment/backup/sds/20261129-184042F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_009__delete_segment,file removed,pgbackrest_009
+pgbackrest_057__delete_segment,pgbackrest,pg,corrupted,delete_segment,data/corrupted/pgbackrest/pgbackrest_057__delete_segment/backup/sds/20261129-190818F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_057__delete_segment,file removed,pgbackrest_057
+pgbackrest_050__delete_segment,pgbackrest,pg,corrupted,delete_segment,data/corrupted/pgbackrest/pgbackrest_050__delete_segment/backup/sds/20261129-190551F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_050__delete_segment,file removed,pgbackrest_050
+mariabackup_032__truncate,mariabackup,maria,corrupted,truncate,data/corrupted/mariabackup/mariabackup_032__truncate.mbstream,data/corrupted/mariabackup/mariabackup_032__truncate.mbstream,270735994->83324618 bytes,mariabackup_032
+mariabackup_063__truncate,mariabackup,maria,corrupted,truncate,data/corrupted/mariabackup/mariabackup_063__truncate.mbstream,data/corrupted/mariabackup/mariabackup_063__truncate.mbstream,269708478->71249320 bytes,mariabackup_063
+mariabackup_017__truncate,mariabackup,maria,corrupted,truncate,data/corrupted/mariabackup/mariabackup_017__truncate.mbstream,data/corrupted/mariabackup/mariabackup_017__truncate.mbstream,269346417->153843044 bytes,mariabackup_017
+mariabackup_029__truncate,mariabackup,maria,corrupted,truncate,data/corrupted/mariabackup/mariabackup_029__truncate.mbstream,data/corrupted/mariabackup/mariabackup_029__truncate.mbstream,270468364->130148590 bytes,mariabackup_029
+mariabackup_004__truncate,mariabackup,maria,corrupted,truncate,data/corrupted/mariabackup/mariabackup_004__truncate.mbstream,data/corrupted/mariabackup/mariabackup_004__truncate.mbstream,268227714->216342914 bytes,mariabackup_004
+mariabackup_061__truncate,mariabackup,maria,corrupted,truncate,data/corrupted/mariabackup/mariabackup_061__truncate.mbstream,data/corrupted/mariabackup/mariabackup_061__truncate.mbstream,269517902->225435348 bytes,mariabackup_061
+mariabackup_034__bitflip,mariabackup,maria,corrupted,bitflip,data/corrupted/mariabackup/mariabackup_034__bitflip.mbstream,data/corrupted/mariabackup/mariabackup_034__bitflip.mbstream,offset=185821137 bit=7,mariabackup_034
+mariabackup_011__bitflip,mariabackup,maria,corrupted,bitflip,data/corrupted/mariabackup/mariabackup_011__bitflip.mbstream,data/corrupted/mariabackup/mariabackup_011__bitflip.mbstream,offset=127377079 bit=5,mariabackup_011
+mariabackup_010__bitflip,mariabackup,maria,corrupted,bitflip,data/corrupted/mariabackup/mariabackup_010__bitflip.mbstream,data/corrupted/mariabackup/mariabackup_010__bitflip.mbstream,offset=210671347 bit=6,mariabackup_010
+mariabackup_042__bitflip,mariabackup,maria,corrupted,bitflip,data/corrupted/mariabackup/mariabackup_042__bitflip.mbstream,data/corrupted/mariabackup/mariabackup_042__bitflip.mbstream,offset=219508661 bit=7,mariabackup_042
+mariabackup_054__bitflip,mariabackup,maria,corrupted,bitflip,data/corrupted/mariabackup/mariabackup_054__bitflip.mbstream,data/corrupted/mariabackup/mariabackup_054__bitflip.mbstream,offset=53950500 bit=3,mariabackup_054
+mariabackup_024__bitflip,mariabackup,maria,corrupted,bitflip,data/corrupted/mariabackup/mariabackup_024__bitflip.mbstream,data/corrupted/mariabackup/mariabackup_024__bitflip.mbstream,offset=24280889 bit=4,mariabackup_024
+mariabackup_051__delete_segment,mariabackup,maria,corrupted,delete_segment,data/corrupted/mariabackup/mariabackup_051__delete_segment.mbstream,data/corrupted/mariabackup/mariabackup_051__delete_segment.mbstream,removed 65536 bytes at offset 161003950,mariabackup_051
+mariabackup_035__delete_segment,mariabackup,maria,corrupted,delete_segment,data/corrupted/mariabackup/mariabackup_035__delete_segment.mbstream,data/corrupted/mariabackup/mariabackup_035__delete_segment.mbstream,removed 1048576 bytes at offset 240645041,mariabackup_035
+mariabackup_039__delete_segment,mariabackup,maria,corrupted,delete_segment,data/corrupted/mariabackup/mariabackup_039__delete_segment.mbstream,data/corrupted/mariabackup/mariabackup_039__delete_segment.mbstream,removed 65536 bytes at offset 130863843,mariabackup_039
+mariabackup_070__delete_segment,mariabackup,maria,corrupted,delete_segment,data/corrupted/mariabackup/mariabackup_070__delete_segment.mbstream,data/corrupted/mariabackup/mariabackup_070__delete_segment.mbstream,removed 262144 bytes at offset 53308381,mariabackup_070
+mariabackup_037__delete_segment,mariabackup,maria,corrupted,delete_segment,data/corrupted/mariabackup/mariabackup_037__delete_segment.mbstream,data/corrupted/mariabackup/mariabackup_037__delete_segment.mbstream,removed 65536 bytes at offset 198733112,mariabackup_037
+mariabackup_027__delete_segment,mariabackup,maria,corrupted,delete_segment,data/corrupted/mariabackup/mariabackup_027__delete_segment.mbstream,data/corrupted/mariabackup/mariabackup_027__delete_segment.mbstream,removed 1048576 bytes at offset 213621545,mariabackup_027
+pgdump_057__tampered_consistent,pgdump,pg,corrupted,tampered_consistent,data/corrupted/pgdump/pgdump_057__tampered_consistent.dump,data/corrupted/pgdump/pgdump_057__tampered_consistent.dump,table=order_items rows_modified=203,pgdump_057
+pgdump_026__tampered_consistent,pgdump,pg,corrupted,tampered_consistent,data/corrupted/pgdump/pgdump_026__tampered_consistent.dump,data/corrupted/pgdump/pgdump_026__tampered_consistent.dump,table=order_items rows_modified=50,pgdump_026
+pgdump_030__tampered_consistent,pgdump,pg,corrupted,tampered_consistent,data/corrupted/pgdump/pgdump_030__tampered_consistent.dump,data/corrupted/pgdump/pgdump_030__tampered_consistent.dump,table=orders rows_modified=503,pgdump_030
+pgdump_049__tampered_consistent,pgdump,pg,corrupted,tampered_consistent,data/corrupted/pgdump/pgdump_049__tampered_consistent.dump,data/corrupted/pgdump/pgdump_049__tampered_consistent.dump,table=orders rows_modified=203,pgdump_049
+pgdump_048__tampered_consistent,pgdump,pg,corrupted,tampered_consistent,data/corrupted/pgdump/pgdump_048__tampered_consistent.dump,data/corrupted/pgdump/pgdump_048__tampered_consistent.dump,table=order_items rows_modified=203,pgdump_048
+pgdump_046__tampered_consistent,pgdump,pg,corrupted,tampered_consistent,data/corrupted/pgdump/pgdump_046__tampered_consistent.dump,data/corrupted/pgdump/pgdump_046__tampered_consistent.dump,table=orders rows_modified=51,pgdump_046
+pgbackrest_066__tampered_consistent,pgbackrest,pg,corrupted,tampered_consistent,data/corrupted/pgbackrest/pgbackrest_066__tampered_consistent/backup/sds/20261129-191125F/pg_data/base/16384/16437.gz,data/corrupted/pgbackrest/pgbackrest_066__tampered_consistent,offset=10409362 bit=0,pgbackrest_066
+pgbackrest_031__tampered_consistent,pgbackrest,pg,corrupted,tampered_consistent,data/corrupted/pgbackrest/pgbackrest_031__tampered_consistent/backup/sds/20261129-185918F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_031__tampered_consistent,offset=25846378 bit=5,pgbackrest_031
+pgbackrest_068__tampered_consistent,pgbackrest,pg,corrupted,tampered_consistent,data/corrupted/pgbackrest/pgbackrest_068__tampered_consistent/backup/sds/20261129-191207F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_068__tampered_consistent,offset=15102781 bit=2,pgbackrest_068
+pgbackrest_067__tampered_consistent,pgbackrest,pg,corrupted,tampered_consistent,data/corrupted/pgbackrest/pgbackrest_067__tampered_consistent/backup/sds/20261129-191146F/pg_data/base/16384/16428.gz,data/corrupted/pgbackrest/pgbackrest_067__tampered_consistent,offset=2289455 bit=1,pgbackrest_067
+pgbackrest_023__tampered_consistent,pgbackrest,pg,corrupted,tampered_consistent,data/corrupted/pgbackrest/pgbackrest_023__tampered_consistent/backup/sds/20261129-185633F/pg_data/base/16384/16437.gz,data/corrupted/pgbackrest/pgbackrest_023__tampered_consistent,offset=4230812 bit=7,pgbackrest_023
+pgbackrest_024__tampered_consistent,pgbackrest,pg,corrupted,tampered_consistent,data/corrupted/pgbackrest/pgbackrest_024__tampered_consistent/backup/sds/20261129-185654F/pg_data/base/16384/16449.gz,data/corrupted/pgbackrest/pgbackrest_024__tampered_consistent,offset=6093569 bit=6,pgbackrest_024
+mariabackup_038__tampered_consistent,mariabackup,maria,corrupted,tampered_consistent,data/corrupted/mariabackup/mariabackup_038__tampered_consistent.mbstream,data/corrupted/mariabackup/mariabackup_038__tampered_consistent.mbstream,offset=86531094 bit=7,mariabackup_038
+mariabackup_052__tampered_consistent,mariabackup,maria,corrupted,tampered_consistent,data/corrupted/mariabackup/mariabackup_052__tampered_consistent.mbstream,data/corrupted/mariabackup/mariabackup_052__tampered_consistent.mbstream,offset=99451894 bit=1,mariabackup_052
+mariabackup_006__tampered_consistent,mariabackup,maria,corrupted,tampered_consistent,data/corrupted/mariabackup/mariabackup_006__tampered_consistent.mbstream,data/corrupted/mariabackup/mariabackup_006__tampered_consistent.mbstream,offset=183445099 bit=7,mariabackup_006
+mariabackup_047__tampered_consistent,mariabackup,maria,corrupted,tampered_consistent,data/corrupted/mariabackup/mariabackup_047__tampered_consistent.mbstream,data/corrupted/mariabackup/mariabackup_047__tampered_consistent.mbstream,offset=52144590 bit=1,mariabackup_047
+mariabackup_059__tampered_consistent,mariabackup,maria,corrupted,tampered_consistent,data/corrupted/mariabackup/mariabackup_059__tampered_consistent.mbstream,data/corrupted/mariabackup/mariabackup_059__tampered_consistent.mbstream,offset=40353943 bit=7,mariabackup_059
+mariabackup_064__tampered_consistent,mariabackup,maria,corrupted,tampered_consistent,data/corrupted/mariabackup/mariabackup_064__tampered_consistent.mbstream,data/corrupted/mariabackup/mariabackup_064__tampered_consistent.mbstream,offset=121674886 bit=0,mariabackup_064

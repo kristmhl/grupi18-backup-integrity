@@ -1,0 +1,35 @@
+# Sekrete dhe çelësa (kurrë në Git)
+.env
+*.key
+*.pem
+*.gpg
+secrets/
+
+# Backup-et e mëdha dhe të dhëna të gjeneruara (rigjenerohen me skriptat)
+data/backups/
+data/corrupted/
+*.dump
+*.sql.gz
+*.tar.zst
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Docker volumes lokale
+lab/volumes/
+
+# Sistemi
+.DS_Store
+Thumbs.db
+
+# Punimi (artefakte LaTeX)
+paper/*.aux
+paper/*.log
+paper/*.out
+
+# Rigjenerohet me skriptat (manifeste dhe nenshkrime per backup) dhe shenjat e perfundimit
+data/integrity/
+data/results/.done_*
